@@ -2,7 +2,7 @@
 
 ### 中文版
 
-**PBXWork**（https://pbxwork.com/）是一款基于 **FreeSWITCH** 开发的现代企业级 PBX 电话系统平台。
+**PBXWork**（https://pbxwork.com/） 是一款基于 **FreeSWITCH** 开发的现代企业级 PBX 电话系统平台。
 
 它提供友好的 Web 管理界面，支持分机管理、SIP 中继、IVR、呼叫队列、录音、语音邮件等完整 PBX 功能，同时支持多租户、本地部署和 Docker 快速安装。
 
